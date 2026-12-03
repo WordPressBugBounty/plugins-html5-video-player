@@ -2,14 +2,14 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: HTML5 Video Player – embed fast, responsive videos with ease 2.14.3\n"
+"Project-Id-Version: HTML5 Video Player – embed fast, responsive videos with ease 2.15.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/html5-video-player\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-17T05:00:48+00:00\n"
+"POT-Creation-Date: 2026-12-02T09:16:24+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: html5-video-player\n"
@@ -39,18 +39,46 @@ msgstr ""
 msgid "http://bplugins.com"
 msgstr ""
 
+#: blocks.php:117
+msgid "This video can't be played right now."
+msgstr ""
+
+#: blocks.php:118
+msgid "This video can't be played."
+msgstr ""
+
+#: blocks.php:119
+msgid "The file was not found, is blocked, or is in a format this browser can't play."
+msgstr ""
+
+#: blocks.php:120
+msgid "The video link starts with http:// but this page is https://, so the browser blocked it. Use an https:// link."
+msgstr ""
+
+#: blocks.php:121
+msgid "This file format (for example .mov or HEVC) is not supported by most browsers. Convert it to MP4 (H.264)."
+msgstr ""
+
+#: blocks.php:122
+msgid "The connection was lost while the video was loading."
+msgstr ""
+
+#: blocks.php:123
+msgid "The video file is damaged or uses a codec this browser can't play."
+msgstr ""
+
 #: build/blocks/playlist/render.php:146
 msgid "Playlist Videos"
 msgstr ""
 
-#: inc/admin.php:86
 #: inc/admin.php:87
+#: inc/admin.php:88
 msgid "Demo & Help"
 msgstr ""
 
-#: inc/admin.php:99
 #: inc/admin.php:100
-#: inc/admin.php:114
+#: inc/admin.php:101
+#: inc/admin.php:115
 msgid "Guided Setup"
 msgstr ""
 
@@ -87,53 +115,89 @@ msgstr ""
 msgid "Start Guided Setup"
 msgstr ""
 
-#: inc/class-h5vp-promo-banner.php:155
-msgid "Black Friday Sale – 45% OFF"
+#. translators: %d: Lifetime discount percentage.
+#: inc/class-h5vp-deal.php:98
+#, php-format
+msgid "up to %d%%"
 msgstr ""
 
-#: inc/class-h5vp-promo-banner.php:444
-#: inc/class-h5vp-promo-banner.php:445
+#. translators: %d: Discount percentage.
+#: inc/class-h5vp-deal.php:100
+#, php-format
+msgid "%d%%"
+msgstr ""
+
+#. translators: %d: Lifetime discount percentage.
+#: inc/class-h5vp-deal.php:127
+#, php-format
+msgid "UP TO %d%%"
+msgstr ""
+
+#. translators: %d: Discount percentage.
+#: inc/class-h5vp-deal.php:129
+#, php-format
+msgid "%d%% OFF"
+msgstr ""
+
+#: inc/class-h5vp-deal.php:133
+msgid "Black Friday Deal"
+msgstr ""
+
+#: inc/class-h5vp-deal.php:134
+msgid "Black Friday"
+msgstr ""
+
+#. translators: %s: The discount, e.g. "45%" or "up to 60%".
+#: inc/class-h5vp-promo-banner.php:133
+#, php-format
+msgid "Get Pro Now and Save %s in this BFCM!"
+msgstr ""
+
+#: inc/class-h5vp-promo-banner.php:419
+#: inc/class-h5vp-promo-banner.php:420
 #: inc/Elementor/VideoPlayer.php:52
 msgid "HTML5 Video Player"
 msgstr ""
 
-#: inc/class-h5vp-promo-banner.php:452
-msgid "HTML5 Video Player's Biggest Black Friday Sale is Live – Up to 45% OFF!"
+#. translators: %s: The discount, e.g. "45%" or "up to 60%".
+#: inc/class-h5vp-promo-banner.php:432
+#, php-format
+msgid "HTML5 Video Player's Biggest Black Friday Sale is Live – Save %s!"
 msgstr ""
 
-#: inc/class-h5vp-promo-banner.php:455
+#: inc/class-h5vp-promo-banner.php:440
 msgid "The biggest deal of the year is here! This is your once-a-year opportunity to upgrade to HTML5 Video Player Pro at an exclusive price."
 msgstr ""
 
-#: inc/class-h5vp-promo-banner.php:455
+#: inc/class-h5vp-promo-banner.php:440
 msgid "Unlock quality switcher, sticky player, video ads (VAST), and everything you need to take your video playback to the next level!"
 msgstr ""
 
-#: inc/class-h5vp-promo-banner.php:458
+#: inc/class-h5vp-promo-banner.php:443
 msgid "Quality Switcher"
 msgstr ""
 
-#: inc/class-h5vp-promo-banner.php:459
+#: inc/class-h5vp-promo-banner.php:444
 msgid "Sticky Video Player"
 msgstr ""
 
-#: inc/class-h5vp-promo-banner.php:460
+#: inc/class-h5vp-promo-banner.php:445
 msgid "Video Ads (VAST)"
 msgstr ""
 
-#: inc/class-h5vp-promo-banner.php:461
+#: inc/class-h5vp-promo-banner.php:446
 msgid "Password Protection"
 msgstr ""
 
-#: inc/class-h5vp-promo-banner.php:467
+#: inc/class-h5vp-promo-banner.php:452
 msgid "Unlock PRO Features →"
 msgstr ""
 
-#: inc/class-h5vp-promo-banner.php:474
+#: inc/class-h5vp-promo-banner.php:459
 msgid "Dismiss"
 msgstr ""
 
-#: inc/class-h5vp-promo-banner.php:475
+#: inc/class-h5vp-promo-banner.php:460
 msgid "Dismiss banner"
 msgstr ""
 
@@ -155,8 +219,108 @@ msgstr ""
 msgid "Remove"
 msgstr ""
 
+#: inc/Elementor/VideoLibrary.php:27
+msgid "HTML5 Video Library"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:50
+msgid "Video Library"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:55
+msgid "All categories"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:66
+msgid "Video category"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:67
+msgid "Sort players into categories in Html5 Video Player > Video Categories."
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:75
+msgid "Grid"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:76
+msgid "List"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:80
+msgid "Playlist (one player, the list beside it)"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:85
+#: inc/Services/QuickPlayerLayout.php:51
+msgid "Layout"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:95
+msgid "Columns"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:108
+msgid "How many videos"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:120
+msgid "Order by"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:124
+msgid "Date"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:125
+#: build/blocks/playlist/index.js:1
+msgid "Title"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:126
+msgid "Random"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:134
+msgid "Order"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:138
+msgid "Newest first"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:139
+msgid "Oldest first"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:148
+msgid "Show titles"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:150
+#: inc/Elementor/VideoPlayer.php:243
+#: inc/Elementor/VideoPlayer.php:256
+#: inc/Elementor/VideoPlayer.php:269
+#: inc/Elementor/VideoPlayer.php:283
+#: inc/Elementor/VideoPlayer.php:299
+#: inc/Elementor/VideoPlayer.php:312
+#: inc/Field/QuickPlayer.php:65
+msgid "Yes"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:151
+#: inc/Elementor/VideoPlayer.php:244
+#: inc/Elementor/VideoPlayer.php:257
+#: inc/Elementor/VideoPlayer.php:270
+#: inc/Elementor/VideoPlayer.php:284
+#: inc/Elementor/VideoPlayer.php:300
+#: inc/Elementor/VideoPlayer.php:313
+#: inc/Field/QuickPlayer.php:64
+msgid "No"
+msgstr ""
+
 #: inc/Elementor/VideoPlayer.php:127
-#: inc/Elementor/VideoPlayer.php:499
+#: inc/Elementor/VideoPlayer.php:545
 #: build/blocks/blocks.js:2
 msgid "Settings"
 msgstr ""
@@ -206,26 +370,26 @@ msgid "Width"
 msgstr ""
 
 #: inc/Elementor/VideoPlayer.php:213
-#: inc/Field/QuickPlayer.php:71
-#: inc/Field/VideoPlayer.php:241
+#: inc/Field/QuickPlayer.php:85
+#: inc/Field/VideoPlayer.php:263
 msgid "Alignment"
 msgstr ""
 
 #: inc/Elementor/VideoPlayer.php:217
-#: inc/Field/QuickPlayer.php:75
-#: inc/Field/VideoPlayer.php:244
+#: inc/Field/QuickPlayer.php:89
+#: inc/Field/VideoPlayer.php:266
 msgid "Left"
 msgstr ""
 
 #: inc/Elementor/VideoPlayer.php:221
-#: inc/Field/QuickPlayer.php:76
-#: inc/Field/VideoPlayer.php:245
+#: inc/Field/QuickPlayer.php:90
+#: inc/Field/VideoPlayer.php:267
 msgid "Center"
 msgstr ""
 
 #: inc/Elementor/VideoPlayer.php:225
-#: inc/Field/QuickPlayer.php:77
-#: inc/Field/VideoPlayer.php:246
+#: inc/Field/QuickPlayer.php:91
+#: inc/Field/VideoPlayer.php:268
 msgid "Right"
 msgstr ""
 
@@ -233,24 +397,6 @@ msgstr ""
 #: build/blocks/audio/index.js:1
 #: build/blocks/blocks.js:2
 msgid "Autoplay"
-msgstr ""
-
-#: inc/Elementor/VideoPlayer.php:243
-#: inc/Elementor/VideoPlayer.php:256
-#: inc/Elementor/VideoPlayer.php:269
-#: inc/Elementor/VideoPlayer.php:283
-#: inc/Elementor/VideoPlayer.php:299
-#: inc/Elementor/VideoPlayer.php:312
-msgid "Yes"
-msgstr ""
-
-#: inc/Elementor/VideoPlayer.php:244
-#: inc/Elementor/VideoPlayer.php:257
-#: inc/Elementor/VideoPlayer.php:270
-#: inc/Elementor/VideoPlayer.php:284
-#: inc/Elementor/VideoPlayer.php:300
-#: inc/Elementor/VideoPlayer.php:313
-msgid "No"
 msgstr ""
 
 #: inc/Elementor/VideoPlayer.php:254
@@ -278,71 +424,142 @@ msgid "Allow Inline Playback on iOS"
 msgstr ""
 
 #: inc/Elementor/VideoPlayer.php:323
+#: build/blocks/blocks.js:2
+msgid "Default Volume (%)"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:324
+#: inc/Field/VideoPlayer.php:229
+msgid "The volume the video starts at (0-100). Leave empty for the default. If Muted is on, the video stays muted."
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:336
+msgid "Video Ratio"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:337
+msgid "The shape of the player frame. Default keeps the shape the player always had. Pick a ratio to give Video Fit something to crop."
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:341
+#: inc/Field/QuickPlayer.php:88
+#: inc/Field/VideoPlayer.php:265
+msgid "Default"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:342
+msgid "Square (1:1)"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:343
+msgid "Standard (4:3)"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:344
+msgid "Widescreen (16:9)"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:345
+msgid "Panoramic (21:9)"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:346
+msgid "Portrait (3:4)"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:347
+msgid "Tall (9:16)"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:355
+#: inc/Field/VideoPlayer.php:212
+#: build/blocks/blocks.js:2
+msgid "Video Fit"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:356
+msgid "Fill covers the whole frame and crops the edges instead of showing black bars."
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:360
+#: inc/Field/VideoPlayer.php:214
+#: build/blocks/blocks.js:2
+msgid "Fit (show the whole video)"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:361
+#: inc/Field/VideoPlayer.php:215
+#: build/blocks/blocks.js:2
+msgid "Fill (crop to the frame)"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:369
 #: build/blocks/audio/index.js:1
 #: build/blocks/blocks.js:2
 msgid "Preload"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:327
+#: inc/Elementor/VideoPlayer.php:373
 msgid "Auto - Browser should load the entire file when the page loads."
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:328
+#: inc/Elementor/VideoPlayer.php:374
 msgid "Metadata - Browser should load only meatadata when the page loads."
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:329
+#: inc/Elementor/VideoPlayer.php:375
 msgid "None - Browser should NOT load the file when the page loads."
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:344
+#: inc/Elementor/VideoPlayer.php:390
 #: build/blocks/blocks.js:2
 msgid "Subtitle / Caption"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:352
+#: inc/Elementor/VideoPlayer.php:398
 #: build/blocks/blocks.js:2
 msgid "Language Label & Code"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:356
+#: inc/Elementor/VideoPlayer.php:402
 msgid "Format: Label/code (e.g. English/en)"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:363
+#: inc/Elementor/VideoPlayer.php:409
 #: build/blocks/blocks.js:2
 msgid "Caption File (.vtt)"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:365
+#: inc/Elementor/VideoPlayer.php:411
 msgid "Paste .vtt URL or upload"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:366
+#: inc/Elementor/VideoPlayer.php:412
 msgid "Upload a .vtt subtitle file or paste an external .vtt link."
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:375
+#: inc/Elementor/VideoPlayer.php:421
 #: inc/Field/VideoPlayer.php:123
+#: inc/Services/QuickPlayerLayout.php:52
 #: build/blocks/audio/index.js:1
 msgid "Controls"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:383
+#: inc/Elementor/VideoPlayer.php:429
 msgid "Large Play"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:394
+#: inc/Elementor/VideoPlayer.php:440
 #: inc/Field/VideoPlayer.php:127
 msgid "Restart"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:404
+#: inc/Elementor/VideoPlayer.php:450
 #: inc/Field/VideoPlayer.php:128
 msgid "Rewind"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:415
+#: inc/Elementor/VideoPlayer.php:461
 #: inc/Field/VideoPlayer.php:129
 #: build/blocks/audio/index.js:1
 #: build/blocks/audio/view.js:1
@@ -350,72 +567,89 @@ msgstr ""
 msgid "Play"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:426
+#: inc/Elementor/VideoPlayer.php:472
 msgid "Fast Forward"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:438
+#: inc/Elementor/VideoPlayer.php:484
 #: inc/Field/VideoPlayer.php:131
 msgid "Progressbar"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:449
+#: inc/Elementor/VideoPlayer.php:495
 #: inc/Field/VideoPlayer.php:133
 msgid "Current Time"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:459
+#: inc/Elementor/VideoPlayer.php:505
 #: inc/Field/VideoPlayer.php:132
 msgid "Duration"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:469
+#: inc/Elementor/VideoPlayer.php:515
 msgid "Mute"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:479
+#: inc/Elementor/VideoPlayer.php:525
 #: build/blocks/audio/index.js:1
 #: build/blocks/audio/view.js:1
 msgid "Volume"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:489
+#: inc/Elementor/VideoPlayer.php:535
 #: inc/Field/VideoPlayer.php:136
 msgid "Captions"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:511
+#: inc/Elementor/VideoPlayer.php:557
 #: inc/Field/VideoPlayer.php:138
 msgid "PIP"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:521
+#: inc/Elementor/VideoPlayer.php:567
 msgid "Air Play"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:531
+#: inc/Elementor/VideoPlayer.php:577
 msgid "Full Screen"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:541
+#: inc/Elementor/VideoPlayer.php:587
 msgid "Downlaod"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:694
+#: inc/Elementor/VideoPlayer.php:754
 msgid "Select a video to preview the player."
 msgstr ""
 
-#: inc/Field/QuickPlayer.php:74
-#: inc/Field/VideoPlayer.php:243
-msgid "Default"
+#: inc/Field/QuickPlayer.php:56
+msgid "Convert YouTube & Vimeo embeds"
 msgstr ""
 
-#: inc/Field/QuickPlayer.php:79
-msgid "Position the player inside its container. Only visible once the player width is narrower than the container. Override a single shortcode with align=\"center\", or opt one out of this default with align=\"none\"."
+#: inc/Field/QuickPlayer.php:57
+msgid "Show WordPress YouTube and Vimeo embeds in this player (front end only)."
+msgstr ""
+
+#: inc/Field/QuickPlayer.php:59
+msgid "Add to one Embed block to convert it, even when this switch is off."
+msgstr ""
+
+#: inc/Field/QuickPlayer.php:60
+msgid "Add to one Embed block to keep it as WordPress shows it, even when this switch is on."
+msgstr ""
+
+#: inc/Field/QuickPlayer.php:61
+msgid "Where: select the Embed block, then Advanced, then Additional CSS class(es)."
+msgstr ""
+
+#: inc/Field/QuickPlayer.php:93
+#: inc/Field/VideoPlayer.php:270
+msgid "Where the player sits in its container (visible once the player width is narrower). Per shortcode: align=center, or align=none to opt out."
 msgstr ""
 
 #: inc/Field/Settings.php:44
-msgid "Shortcode/Player"
+#: build/blocks/audio/index.js:1
+msgid "General"
 msgstr ""
 
 #: inc/Field/Settings.php:48
@@ -424,7 +658,7 @@ msgid "Use the block editor for new players"
 msgstr ""
 
 #: inc/Field/Settings.php:50
-msgid "When enabled, Add New Player opens in the Gutenberg block editor instead of the classic screen. Which editor a player uses is recorded when it is created, so changing this only affects players you add from now on."
+msgid "Add New Player opens in the block editor instead of the classic screen. It applies to players you add from now on, not to existing ones."
 msgstr ""
 
 #: inc/Field/Settings.php:56
@@ -549,16 +783,40 @@ msgstr ""
 msgid "Select the width-to-height ratio used to display the video."
 msgstr ""
 
-#: inc/Field/VideoPlayer.php:213
+#: inc/Field/VideoPlayer.php:218
+msgid "Fill covers the whole frame and crops the edges instead of showing black bars. It needs a fixed Ratio above."
+msgstr ""
+
+#: inc/Field/VideoPlayer.php:223
+msgid "Default Volume"
+msgstr ""
+
+#: inc/Field/VideoPlayer.php:235
 msgid "Select the speed options."
 msgstr ""
 
-#: inc/Field/VideoPlayer.php:248
-msgid "Position the player inside its container. Only visible once the player width is narrower than the container — a full width player has nowhere to move."
+#: inc/functions.php:34
+msgid "New"
 msgstr ""
 
-#: inc/functions.php:806
+#: inc/functions.php:841
 msgid "Play video"
+msgstr ""
+
+#: inc/functions.php:957
+msgid "Open this player under Html5 Video Player → All Players and add a video in the Source URL field of the Media tab."
+msgstr ""
+
+#: inc/functions.php:958
+msgid "Add a video in the Source URL field of this block or widget's settings."
+msgstr ""
+
+#: inc/functions.php:964
+msgid "No video to play yet"
+msgstr ""
+
+#: inc/functions.php:966
+msgid "Only you and other site editors can see this message."
 msgstr ""
 
 #: inc/PostType/VideoPlayer.php:62
@@ -606,6 +864,505 @@ msgstr ""
 msgid "Copy and paste this shortcode into your posts, pages and widget"
 msgstr ""
 
+#: inc/Services/LivePreview.php:59
+msgid "Live Preview"
+msgstr ""
+
+#: inc/Services/LivePreview.php:68
+msgid "See the player at the width of a desktop, tablet or phone"
+msgstr ""
+
+#: inc/Services/LivePreview.php:68
+#: inc/Services/LivePreview.php:89
+#: inc/Services/LivePreview.php:92
+msgid "Device Preview"
+msgstr ""
+
+#: inc/Services/LivePreview.php:69
+#: inc/Services/LivePreview.php:99
+msgid "Refresh"
+msgstr ""
+
+#: inc/Services/LivePreview.php:72
+msgid "Player live preview"
+msgstr ""
+
+#: inc/Services/LivePreview.php:74
+msgid "This is how the player looks in this column. To see it on a tablet or a phone, click Device Preview."
+msgstr ""
+
+#: inc/Services/LivePreview.php:93
+msgid "Device"
+msgstr ""
+
+#: inc/Services/LivePreview.php:94
+msgid "Desktop"
+msgstr ""
+
+#: inc/Services/LivePreview.php:95
+msgid "Tablet"
+msgstr ""
+
+#: inc/Services/LivePreview.php:96
+msgid "Mobile"
+msgstr ""
+
+#: inc/Services/LivePreview.php:100
+msgid "Close"
+msgstr ""
+
+#: inc/Services/LivePreview.php:103
+msgid "Player preview on a device"
+msgstr ""
+
+#: inc/Services/LivePreview.php:105
+msgid "Your unsaved settings, as a visitor would see them at that width. Nothing is saved until you click Publish or Update."
+msgstr ""
+
+#: inc/Services/LivePreview.php:131
+msgid "Desktop: full width"
+msgstr ""
+
+#: inc/Services/LivePreview.php:132
+msgid "Tablet: 768px wide"
+msgstr ""
+
+#: inc/Services/LivePreview.php:133
+msgid "Mobile: 390px wide"
+msgstr ""
+
+#: inc/Services/LivePreview.php:134
+msgid "Updating preview…"
+msgstr ""
+
+#: inc/Services/LivePreview.php:135
+msgid "The preview could not be loaded. Click Refresh to try again."
+msgstr ""
+
+#: inc/Services/LivePreview.php:155
+msgid "Sorry, you are not allowed to preview this player."
+msgstr ""
+
+#: inc/Services/LivePreview.php:204
+msgid "Nothing to preview yet"
+msgstr ""
+
+#: inc/Services/LivePreview.php:205
+msgid "Add a video in Video Source or Source URL to see the player here."
+msgstr ""
+
+#: inc/Services/MetaboxSearch.php:40
+msgid "Search…"
+msgstr ""
+
+#: inc/Services/MetaboxSearch.php:40
+msgid "Search settings"
+msgstr ""
+
+#: inc/Services/ProNotice.php:45
+#: inc/Services/ProNotice.php:113
+msgid "Custom field source"
+msgstr ""
+
+#: inc/Services/ProNotice.php:45
+msgid "Play the video whose address is in a custom field (ACF or post meta)."
+msgstr ""
+
+#: inc/Services/ProNotice.php:46
+msgid "Cloud sources"
+msgstr ""
+
+#: inc/Services/ProNotice.php:46
+msgid "Pick videos from your Amazon S3 bucket with the file manager."
+msgstr ""
+
+#: inc/Services/ProNotice.php:47
+#: build/dashboard.js:2
+msgid "Video Quality Switcher"
+msgstr ""
+
+#: inc/Services/ProNotice.php:47
+msgid "Let viewers switch between several qualities (360p, 720p, 1080p)."
+msgstr ""
+
+#: inc/Services/ProNotice.php:48
+msgid "Subtitles"
+msgstr ""
+
+#: inc/Services/ProNotice.php:48
+msgid "Add several subtitle tracks, turn one on by default and choose the language shown on load."
+msgstr ""
+
+#: inc/Services/ProNotice.php:49
+msgid "Chapters / Markers"
+msgstr ""
+
+#: inc/Services/ProNotice.php:49
+msgid "Add chapter markers so viewers can jump through the video."
+msgstr ""
+
+#: inc/Services/ProNotice.php:50
+msgid "Custom Download URL"
+msgstr ""
+
+#: inc/Services/ProNotice.php:50
+msgid "Give the Download button its own link."
+msgstr ""
+
+#: inc/Services/ProNotice.php:53
+#: inc/Services/ProNotice.php:86
+msgid "Pro controls"
+msgstr ""
+
+#: inc/Services/ProNotice.php:53
+msgid "More control buttons: Restart, Rewind, Fast Forward, Download, Airplay and more."
+msgstr ""
+
+#: inc/Services/ProNotice.php:54
+msgid "Seek Time & Start Time"
+msgstr ""
+
+#: inc/Services/ProNotice.php:54
+msgid "Set how far fast forward and rewind skip, and the second where the video starts."
+msgstr ""
+
+#: inc/Services/ProNotice.php:55
+msgid "Disable Pause"
+msgstr ""
+
+#: inc/Services/ProNotice.php:55
+msgid "Stop viewers from pausing the video."
+msgstr ""
+
+#: inc/Services/ProNotice.php:56
+msgid "Save State"
+msgstr ""
+
+#: inc/Services/ProNotice.php:56
+msgid "Resume playback where the viewer stopped."
+msgstr ""
+
+#: inc/Services/ProNotice.php:57
+msgid "Sticky Mode"
+msgstr ""
+
+#: inc/Services/ProNotice.php:57
+msgid "Keep the player on screen while the page scrolls."
+msgstr ""
+
+#: inc/Services/ProNotice.php:58
+msgid "Reset On End & Thumbnail on pause"
+msgstr ""
+
+#: inc/Services/ProNotice.php:58
+msgid "Go back to the start when it ends, and show the thumbnail while paused."
+msgstr ""
+
+#: inc/Services/ProNotice.php:59
+#: build/dashboard.js:2
+msgid "Google VAST Ads"
+msgstr ""
+
+#: inc/Services/ProNotice.php:59
+msgid "Show video ads from a VAST tag."
+msgstr ""
+
+#: inc/Services/ProNotice.php:60
+#: inc/Services/ProNotice.php:83
+#: inc/Services/ProNotice.php:117
+#: inc/Services/QuickPlayerLayout.php:134
+msgid "Hide YouTube UI"
+msgstr ""
+
+#: inc/Services/ProNotice.php:60
+#: inc/Services/ProNotice.php:83
+msgid "Hide the YouTube controls on YouTube videos."
+msgstr ""
+
+#: inc/Services/ProNotice.php:61
+msgid "Custom Play Button"
+msgstr ""
+
+#: inc/Services/ProNotice.php:61
+msgid "Start the player from a button of your own (CSS selector)."
+msgstr ""
+
+#: inc/Services/ProNotice.php:62
+#: build/dashboard.js:2
+msgid "Popup Player"
+msgstr ""
+
+#: inc/Services/ProNotice.php:62
+msgid "Open the player in a popup from a button."
+msgstr ""
+
+#: inc/Services/ProNotice.php:63
+#: inc/Services/ProNotice.php:114
+msgid "End Screen & Up next"
+msgstr ""
+
+#: inc/Services/ProNotice.php:63
+msgid "Show a message or the next videos when the video ends."
+msgstr ""
+
+#: inc/Services/ProNotice.php:64
+msgid "Password"
+msgstr ""
+
+#: inc/Services/ProNotice.php:64
+msgid "Protect a video with a password."
+msgstr ""
+
+#: inc/Services/ProNotice.php:65
+#: inc/Services/ProNotice.php:115
+msgid "Who Can See This Video"
+msgstr ""
+
+#: inc/Services/ProNotice.php:65
+msgid "Limit a video to logged-in users, roles or chosen users."
+msgstr ""
+
+#: inc/Services/ProNotice.php:66
+#: inc/Services/ProNotice.php:116
+msgid "Protect Stream Link"
+msgstr ""
+
+#: inc/Services/ProNotice.php:66
+msgid "Hide the real address of an HLS stream."
+msgstr ""
+
+#: inc/Services/ProNotice.php:67
+msgid "Email Capture"
+msgstr ""
+
+#: inc/Services/ProNotice.php:67
+msgid "Ask for an e-mail before the video and send it to Mailchimp, MailerLite, ActiveCampaign, FluentCRM or a webhook."
+msgstr ""
+
+#: inc/Services/ProNotice.php:68
+msgid "SEO (Google)"
+msgstr ""
+
+#: inc/Services/ProNotice.php:68
+msgid "Add video markup so Google can show the video in search."
+msgstr ""
+
+#: inc/Services/ProNotice.php:71
+msgid "Skins"
+msgstr ""
+
+#: inc/Services/ProNotice.php:71
+msgid "Choose from more designed player skins."
+msgstr ""
+
+#: inc/Services/ProNotice.php:72
+msgid "Branding / Overlay"
+msgstr ""
+
+#: inc/Services/ProNotice.php:72
+msgid "Put your logo (with its size for desktop, tablet and mobile) or a text on the video, with a link, colors and position."
+msgstr ""
+
+#: inc/Services/ProNotice.php:73
+msgid "Watermark"
+msgstr ""
+
+#: inc/Services/ProNotice.php:73
+msgid "Show the name or e-mail of the viewer, or your own text, over the video."
+msgstr ""
+
+#: inc/Services/ProNotice.php:74
+msgid "CSS ID & Custom CSS"
+msgstr ""
+
+#: inc/Services/ProNotice.php:74
+msgid "Give the player an ID and your own CSS."
+msgstr ""
+
+#: inc/Services/ProNotice.php:79
+#: inc/Services/QuickPlayerLayout.php:131
+msgid "Apply to all previous videos"
+msgstr ""
+
+#: inc/Services/ProNotice.php:79
+msgid "Show the videos WordPress already displays in this player."
+msgstr ""
+
+#: inc/Services/ProNotice.php:82
+msgid "Seek Time"
+msgstr ""
+
+#: inc/Services/ProNotice.php:82
+msgid "Set how many seconds fast forward and rewind skip."
+msgstr ""
+
+#: inc/Services/ProNotice.php:86
+msgid "More control buttons, such as Restart, Rewind, Fast Forward and Download."
+msgstr ""
+
+#: inc/Services/ProNotice.php:91
+msgid "Default player settings"
+msgstr ""
+
+#: inc/Services/ProNotice.php:91
+msgid "Set Repeat, Muted, Auto Play, Width, Seek Time, Preload and the control buttons once, for every shortcode player."
+msgstr ""
+
+#: inc/Services/ProNotice.php:92
+msgid "Speed & Captions"
+msgstr ""
+
+#: inc/Services/ProNotice.php:92
+msgid "Choose the speed list, and the caption size, color and background."
+msgstr ""
+
+#: inc/Services/ProNotice.php:93
+msgid "Player Translation"
+msgstr ""
+
+#: inc/Services/ProNotice.php:93
+msgid "Translate every text of the player."
+msgstr ""
+
+#: inc/Services/ProNotice.php:94
+msgid "Subtitle converter"
+msgstr ""
+
+#: inc/Services/ProNotice.php:94
+msgid "Convert SRT subtitles to .vtt, and allow .vtt uploads."
+msgstr ""
+
+#: inc/Services/ProNotice.php:95
+msgid "Custom CSS"
+msgstr ""
+
+#: inc/Services/ProNotice.php:95
+msgid "Add your own CSS for the players."
+msgstr ""
+
+#: inc/Services/ProNotice.php:96
+msgid "Analytics & GA4"
+msgstr ""
+
+#: inc/Services/ProNotice.php:96
+msgid "See views and watch time, and send events to Google Analytics."
+msgstr ""
+
+#: inc/Services/ProNotice.php:97
+msgid "Email integrations"
+msgstr ""
+
+#: inc/Services/ProNotice.php:97
+msgid "Connect Mailchimp, MailerLite, ActiveCampaign, FluentCRM or webhooks."
+msgstr ""
+
+#: inc/Services/ProNotice.php:98
+msgid "Amazon S3 keys"
+msgstr ""
+
+#: inc/Services/ProNotice.php:98
+msgid "Connect your S3 bucket to pick videos from it."
+msgstr ""
+
+#: inc/Services/ProNotice.php:99
+msgid "Import / Export"
+msgstr ""
+
+#: inc/Services/ProNotice.php:99
+msgid "Move a player to another site as a file."
+msgstr ""
+
+#: inc/Services/ProNotice.php:183
+msgid "Unlock More with HTML5 Video Player Pro"
+msgstr ""
+
+#: inc/Services/ProNotice.php:184
+msgid "Upgrade to use these settings in this tab:"
+msgstr ""
+
+#: inc/Services/ProNotice.php:192
+#: build/onboarding.js:1
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: inc/Services/ProNotice.php:193
+msgid "Your players and settings are kept."
+msgstr ""
+
+#: inc/Services/QuickPlayerLayout.php:49
+msgid "Quick Start"
+msgstr ""
+
+#: inc/Services/QuickPlayerLayout.php:50
+#: build/blocks/audio/index.js:1
+msgid "Playback"
+msgstr ""
+
+#: inc/Services/QuickPlayerLayout.php:135
+msgid "Experimental. Hides the YouTube controls on YouTube videos. Check that it works for your video."
+msgstr ""
+
+#: inc/Services/QuickPlayerLayout.php:139
+msgid "Auto: load the whole file (slower page)"
+msgstr ""
+
+#: inc/Services/QuickPlayerLayout.php:140
+msgid "Metadata: load only the video details"
+msgstr ""
+
+#: inc/Services/QuickPlayerLayout.php:141
+msgid "None: load nothing until the video is played"
+msgstr ""
+
+#: inc/Services/QuickPlayerLayout.php:145
+msgid "Control buttons"
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:57
+#: inc/Services/VideoLibrary.php:65
+msgid "Video Categories"
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:58
+msgid "Video Category"
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:59
+msgid "Search Categories"
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:60
+msgid "All Categories"
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:61
+msgid "Edit Category"
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:62
+msgid "Update Category"
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:63
+msgid "Add New Category"
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:64
+msgid "New Category Name"
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:66
+msgid "No categories found."
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:158
+msgid "Video Library: choose a video category."
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:165
+msgid "This video category has no videos yet."
+msgstr ""
+
 #: build/blocks/audio/index.js:1
 #: build/blocks/blocks.js:2
 #: build/blocks/playlist/index.js:1
@@ -616,10 +1373,6 @@ msgstr ""
 #: build/blocks/blocks.js:2
 #: build/blocks/playlist/index.js:1
 msgid "Copy Shortcode"
-msgstr ""
-
-#: build/blocks/audio/index.js:1
-msgid "General"
 msgstr ""
 
 #: build/blocks/audio/index.js:1
@@ -653,10 +1406,6 @@ msgstr ""
 
 #: build/blocks/audio/index.js:1
 msgid "Compact Pill (Inline)"
-msgstr ""
-
-#: build/blocks/audio/index.js:1
-msgid "Playback"
 msgstr ""
 
 #: build/blocks/audio/index.js:1
@@ -940,11 +1689,19 @@ msgid "muted should be enabled"
 msgstr ""
 
 #: build/blocks/blocks.js:2
+msgid "The volume the video starts at, from 0 to 100. Leave empty to keep the default. If Muted is on, the video stays muted."
+msgstr ""
+
+#: build/blocks/blocks.js:2
 msgid "Allow inline playback on iOS"
 msgstr ""
 
 #: build/blocks/blocks.js:2
 msgid "Video Ratio (Aspect Ratio)"
+msgstr ""
+
+#: build/blocks/blocks.js:2
+msgid "Fit shows the whole video (black bars if the shapes differ). Fill covers the whole frame and crops the edges. It needs a fixed Video Ratio above; with Original there is nothing to crop."
 msgstr ""
 
 #: build/blocks/blocks.js:2
@@ -1111,10 +1868,6 @@ msgid "Thumbnail"
 msgstr ""
 
 #: build/blocks/playlist/index.js:1
-msgid "Title"
-msgstr ""
-
-#: build/blocks/playlist/index.js:1
 msgid "Video Title"
 msgstr ""
 
@@ -1172,6 +1925,59 @@ msgstr ""
 
 #: build/blocks/playlist/view.js:1
 msgid "Play Now"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Black Friday · Cyber Monday"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "You are on the free version. Upgrade at our lowest price of the year and unlock the quality switcher, sticky player, video ads, password protection and more."
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Let viewers switch between 360p, 720p and 1080p, like YouTube"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Sticky on Scroll"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Keep the player on screen while visitors scroll the page"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Earn from your videos with a VAST ad tag"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Password Protected Videos"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Show a video only to people who have the password"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Open the video in a popup from a button or a poster"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Chapters"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "Add chapter markers so viewers can jump through a long video"
+msgstr ""
+
+#: build/dashboard.js:2
+msgid "View Demos"
+msgstr ""
+
+#: build/dashboard.js:2
+#, js-format
+msgid "Sale ends %s. Prices are in USD."
 msgstr ""
 
 #: build/onboarding.js:1
@@ -1320,10 +2126,6 @@ msgstr ""
 
 #: build/onboarding.js:1
 msgid "Everything marked Included works right now on the free version. Pro unlocks the rest whenever you need it."
-msgstr ""
-
-#: build/onboarding.js:1
-msgid "Upgrade to Pro"
 msgstr ""
 
 #: build/onboarding.js:1
@@ -1554,4 +2356,39 @@ msgstr ""
 #: build/blocks/youtube/block.json
 msgctxt "block keyword"
 msgid "Youtube"
+msgstr ""
+
+#: inc/blocks/video-library/block.json
+msgctxt "block title"
+msgid "Video Library"
+msgstr ""
+
+#: inc/blocks/video-library/block.json
+msgctxt "block description"
+msgid "Show the videos of a video category as a grid or a list."
+msgstr ""
+
+#: inc/blocks/video-library/block.json
+msgctxt "block keyword"
+msgid "video"
+msgstr ""
+
+#: inc/blocks/video-library/block.json
+msgctxt "block keyword"
+msgid "library"
+msgstr ""
+
+#: inc/blocks/video-library/block.json
+msgctxt "block keyword"
+msgid "category"
+msgstr ""
+
+#: inc/blocks/video-library/block.json
+msgctxt "block keyword"
+msgid "grid"
+msgstr ""
+
+#: inc/blocks/video-library/block.json
+msgctxt "block keyword"
+msgid "playlist"
 msgstr ""
