@@ -29,7 +29,7 @@
             },
             "time": "2026-10-22T12:00:44+00:00",
             "type": "library",
-            "installation-source": "source",
+            "installation-source": "dist",
             "autoload": {
                 "files": [
                     "start.php"

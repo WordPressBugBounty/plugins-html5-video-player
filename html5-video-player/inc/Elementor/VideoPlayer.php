@@ -10,9 +10,6 @@ use Elementor\Controls_Manager;
 if (!defined('ABSPATH'))
 	exit; // Exit if accessed directly
 
-if (class_exists(__NAMESPACE__ . '\VideoPlayer')) {
-	return;
-}
 
 /**
  * Elementor Hello World
@@ -584,7 +581,7 @@ class VideoPlayer extends Widget_Base
 		$this->add_control(
 			'download',
 			[
-				'label' => __('Downlaod', 'html5-video-player'),
+				'label' => __('Download', 'html5-video-player'),
 				'type' => Controls_Manager::SWITCHER,
 				'return_value' => 'download',
 				'separator' => 'before',
@@ -606,6 +603,24 @@ class VideoPlayer extends Widget_Base
 	 *
 	 * @access protected
 	 */
+	/**
+	 * The widget only offers "Library or CDN Source", so a YouTube/Vimeo page link pasted there was played as a
+	 * file (the video block's default provider is "self-hosted"). Such a link now plays as YouTube/Vimeo; a file
+	 * address, Vimeo's direct .mp4 links included, keeps the "self-hosted" default as before.
+	 *
+	 * @param string $provider Saved "video_source".
+	 * @param string $source   Video address.
+	 * @return string
+	 */
+	private static function provider_for($provider, $source)
+	{
+		if (in_array($provider, ['youtube', 'vimeo'], true)) {
+			return $provider;
+		}
+		$detected = function_exists('h5vp_link_embed_provider') ? h5vp_link_embed_provider($source) : '';
+		return '' !== $detected ? $detected : 'self-hosted';
+	}
+
 	protected function render()
 	{
 		$s = $this->get_settings_for_display();
@@ -688,9 +703,10 @@ class VideoPlayer extends Widget_Base
 			$options['fit'] = 'cover';
 		}
 
+		// Only a number with a known unit goes into the width (it ends up in inline CSS).
 		$width = '100%';
-		if (isset($s['width']['size'], $s['width']['unit']) && '' !== $s['width']['size']) {
-			$width = $s['width']['size'] . $s['width']['unit'];
+		if (isset($s['width']['size'], $s['width']['unit']) && is_numeric($s['width']['size']) && in_array($s['width']['unit'], ['px', '%', 'em', 'rem', 'vw'], true)) {
+			$width = (0 + $s['width']['size']) . $s['width']['unit'];
 		}
 
 		$subtitles = [];
@@ -707,6 +723,7 @@ class VideoPlayer extends Widget_Base
 		}
 
 		$options = [
+			'provider' => self::provider_for($provider, $video_source),
 			'options' => $options,
 			'uniqueId' => wp_unique_id('h5vp_elementor_'),
 			'source' => $video_source,
@@ -758,16 +775,38 @@ class VideoPlayer extends Widget_Base
 				return;
 			}
 
+			// The editor preview draws unsaved settings: nothing it looks up is stored.
+			add_filter('h5vp_store_lookups', '__return_false');
 			$preview_attributes = apply_filters('h5vp_block_attributes', h5vp_process_block_attributes($options));
+			remove_filter('h5vp_store_lookups', '__return_false');
 			?>
 			<div class="<?php echo esc_attr($preview_class) ?>"
 				data-video-id="<?php echo esc_attr($preview_attributes['video_id'] ?? ''); ?>"
 				data-attributes="<?php echo esc_attr(wp_json_encode($preview_attributes)) ?>"></div>
 			<?php
 		} else {
-			echo wp_kses_post(render_block($block));
+			echo wp_kses(render_block($block), self::allowed_html());
 		}
 
+	}
+
+	/**
+	 * What the player markup may contain: post HTML plus the click-to-load placeholder's play icon (svg),
+	 * its keyboard focus (tabindex) and the image hints, which wp_kses_post() would strip.
+	 *
+	 * @return array
+	 */
+	private static function allowed_html()
+	{
+		$allowed = wp_kses_allowed_html('post');
+		$svg = ['width' => true, 'height' => true, 'viewbox' => true, 'xmlns' => true, 'focusable' => true, 'fill' => true, 'stroke' => true, 'stroke-width' => true, 'stroke-linecap' => true, 'stroke-linejoin' => true, 'aria-hidden' => true, 'class' => true];
+		$allowed['svg'] = isset($allowed['svg']) ? array_merge($allowed['svg'], $svg) : $svg;
+		$allowed['path'] = ['d' => true, 'fill' => true, 'stroke' => true];
+		$allowed['div']['tabindex'] = true;
+		$allowed['img']['fetchpriority'] = true;
+		$allowed['img']['decoding'] = true;
+		$allowed['img']['loading'] = true;
+		return $allowed;
 	}
 
 	public static function i($array, $key1, $key2 = '', $default = false)

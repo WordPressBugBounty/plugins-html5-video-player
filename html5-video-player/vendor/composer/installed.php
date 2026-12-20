@@ -3,7 +3,7 @@
         'name' => 'bplugins/html5-video-player',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => 'e5d83752f97a68c042ba3a4cb3c3eb626633af1d',
+        'reference' => '5e63ffc3c871cf497caf04e8712b16bca4ee7bfa',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'bplugins/html5-video-player' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => 'e5d83752f97a68c042ba3a4cb3c3eb626633af1d',
+            'reference' => '5e63ffc3c871cf497caf04e8712b16bca4ee7bfa',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
