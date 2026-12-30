@@ -27,7 +27,7 @@ SOFTWARE.
 
 ----------------------------------------------------------------
 
-immer 11.2.15 (MIT)
+immer 11.2.26 (MIT)
 https://github.com/immerjs/immer#readme
 
 MIT License
@@ -54,7 +54,7 @@ SOFTWARE.
 
 ----------------------------------------------------------------
 
-lucide-react 1.94.0 (ISC)
+lucide-react 1.96.0 (ISC)
 https://lucide.dev
 
 ISC License

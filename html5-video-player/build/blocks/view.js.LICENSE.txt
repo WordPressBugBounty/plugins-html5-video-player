@@ -27,7 +27,7 @@ SOFTWARE.
 
 ----------------------------------------------------------------
 
-immer 11.2.15 (MIT)
+immer 11.2.26 (MIT)
 https://github.com/immerjs/immer#readme
 
 MIT License
